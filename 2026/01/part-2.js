@@ -1,0 +1,1 @@
+console.log(Object.entries(input.map(n => parseInt(n)).sort().reverse().reduce((c, i) => {c[i] = c[i] ? c[i]+1 : 1; return c}, {})).sort((a, b) => a[1] - b[1]).slice(0, 3).reduce((c, i) => c*parseInt(i[0]), 1))
